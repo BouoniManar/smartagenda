@@ -1,0 +1,20 @@
+# Maven
+target/
+
+# Vs Code
+.idea/
+*.iml
+*.class
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files (si tu utilises .env)
+.env
+
+# Spring Boot
+application.properties 
